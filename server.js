@@ -51,6 +51,9 @@ app.use('/api/auth/login', authLimiter);
 app.use('/api/auth/register', authLimiter);
 
 // ---------- Static uploads ----------
+app.get('/uploads/', (req, res) => {
+  res.json({ success: true, message: 'Uploads endpoint is available' });
+});
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 // ---------- Routes ----------
