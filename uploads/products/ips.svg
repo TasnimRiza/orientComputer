@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef2f5"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a3544"/>
+      <stop offset="100%" stop-color="#0c1219"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#0fb89a"/>
+    </linearGradient>
+    <filter id="soft" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#0c1219" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="900" height="700" fill="url(#bg)"/>
+  <ellipse cx="450" cy="620" rx="280" ry="28" fill="#0c1219" opacity="0.08"/>
+  <g filter="url(#soft)">
+    <rect x="220" y="120" width="460" height="440" rx="26" fill="url(#body)"/>
+    <rect x="260" y="170" width="380" height="140" rx="16" fill="#111827"/>
+    <path d="M290 250 Q360 180 430 250 T570 250" fill="none" stroke="url(#teal)" stroke-width="10" stroke-linecap="round"/>
+    <rect x="275" y="350" width="160" height="70" rx="12" fill="url(#teal)"/>
+    <rect x="465" y="350" width="160" height="70" rx="12" fill="#334155"/>
+    <rect x="275" y="450" width="350" height="55" rx="12" fill="#1e293b"/>
+  </g>
+</svg>

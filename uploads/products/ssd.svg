@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f7f9"/>
+      <stop offset="100%" stop-color="#e8eef3"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a2330"/>
+      <stop offset="100%" stop-color="#0c1219"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3b5"/>
+      <stop offset="100%" stop-color="#0fb89a"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#0c1219" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="900" height="700" fill="url(#bg)"/>
+  <circle cx="760" cy="120" r="160" fill="#0fb89a" opacity="0.08"/>
+  <circle cx="120" cy="600" r="140" fill="#0c1219" opacity="0.05"/>
+  <g filter="url(#shadow)" transform="translate(0,-10)">
+    
+      <rect x="250" y="220" width="400" height="140" rx="10" fill="url(#panel)"/>
+      <rect x="270" y="245" width="90" height="90" rx="6" fill="#0fb89a"/>
+      <text x="315" y="300" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#0c1219">NVMe</text>
+      <circle cx="400" cy="270" r="8" fill="#22d3b5"/>
+      <circle cx="430" cy="270" r="8" fill="#22d3b5" opacity="0.6"/>
+      <circle cx="460" cy="270" r="8" fill="#22d3b5" opacity="0.35"/>
+      <rect x="390" y="300" width="220" height="12" rx="3" fill="#4d647c"/>
+      <rect x="390" y="325" width="180" height="12" rx="3" fill="#4d647c"/>
+      <rect x="250" y="360" width="50" height="18" fill="#94a3b8"/>
+    
+  </g>
+  <text x="450" y="640" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#0c1219">NVMe SSD 1TB</text>
+  <text x="450" y="668" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#4d647c">PCIe 4.0 Storage</text>
+</svg>
