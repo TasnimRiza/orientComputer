@@ -54,6 +54,10 @@ app.use('/api/auth/register', authLimiter);
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 // ---------- Routes ----------
+app.get('/', (req, res) => {
+  res.json({ success: true, message: 'Orient Computer API is running' });
+});
+
 app.get('/api/health', (req, res) => res.json({ success: true, status: 'ok', env: process.env.NODE_ENV }));
 
 app.use('/api', (req, res, next) => {
