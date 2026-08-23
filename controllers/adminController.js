@@ -131,6 +131,31 @@ exports.addInternalNote = asyncHandler(async (req, res) => {
   res.json({ success: true, order });
 });
 
+/**
+ * Permanently delete an order. Destructive — removes audit trail.
+ * If stock was deducted for this order and hasn't been restored yet,
+ * restore it before deletion.
+ */
+exports.deleteOrder = asyncHandler(async (req, res) => {
+  const order = await Order.findById(req.params.id);
+  if (!order) throw new ApiError(404, 'Order not found');
+
+  if (order.stockDeducted) {
+    const Product = require('../models/Product');
+    for (const item of order.items) {
+      if (item.product) {
+        await Product.updateOne(
+          { _id: item.product },
+          { $inc: { stock: item.quantity, salesCount: -item.quantity } }
+        );
+      }
+    }
+  }
+
+  await Order.deleteOne({ _id: order._id });
+  res.json({ success: true, message: `Order ${order.orderNumber} deleted permanently` });
+});
+
 // CUSTOMERS
 exports.listCustomers = asyncHandler(async (req, res) => {
   const page = Math.max(parseInt(req.query.page || '1', 10), 1);

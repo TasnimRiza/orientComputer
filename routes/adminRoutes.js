@@ -12,6 +12,7 @@ router.patch('/orders/:id/status', c.updateOrderStatus);
 router.patch('/orders/:id/payment', c.verifyPayment);
 router.patch('/orders/:id/delivery', c.updateDeliveryStatus);
 router.patch('/orders/:id/note', c.addInternalNote);
+router.delete('/orders/:id', c.deleteOrder);
 
 router.get('/customers', c.listCustomers);
 router.patch('/customers/:id/toggle', c.toggleCustomer);
